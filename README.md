@@ -7,10 +7,8 @@ A Retrieval-Augmented Generation (RAG) chatbot built using Flowise Cloud for ans
 # Public Chatbot URL
 
 ```txt
-https://cloud.flowiseai.com/chatbot/[your-chatbot-id]
+https://cloud.flowiseai.com/chatbot/1b00de8d-8998-4b14-b602-d8f279ed4a72
 ```
-
-Replace with your actual chatbot URL.
 
 ---
 
